@@ -52,7 +52,7 @@ YieldMax charges 5% of earned interest only. This 5% becomes system revenue and 
 
 ### CycleVault
 
-CycleVault allocates between BTC and USDC based on an AI composite score. BTC does not earn lending yield. The USDC portion is sent to YieldMax.
+CycleVault allocates between cbBTC and USDC based on an AI composite score. cbBTC does not earn lending yield. The USDC portion is sent to YieldMax.
 
 Main risks:
 
