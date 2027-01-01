@@ -57,8 +57,6 @@ Currently supported for deposit and withdrawal on Base:
 * USDC
 * ETH
 
-Possible later additions include SOL.
-
 YieldMax only uses pure lending pools with conservative underlying assets, such as USDC, USDT, WETH, WBTC, and cbBTC. It avoids liquidity pools that can suffer impermanent loss, and generally avoids LST, RWA, and non-core stablecoins.
 
 Pools must also pass whitelist checks, including a history of safe operation and acceptable underlying collateral.
