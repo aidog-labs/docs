@@ -34,7 +34,7 @@ Current utilities include:
 * Governance
   $AIDOG can be used as a voting credential for official proposals, including proposals related to protocol parameters.
 * Exchange asset inside AIDOG
-  $AIDOG can be swapped against assets such as USDC, ETH, and VIRTUAL on the Token page and on supported DEX pools. 
+  $AIDOG can be swapped against assets such as USDC, ETH on the Token page and on supported DEX pools. 
 * Liquidity provision
   Users can add $AIDOG liquidity on supported DEX pools, such as Uniswap on Base, and receive trading fees from that pool.
 
