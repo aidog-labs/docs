@@ -46,7 +46,7 @@ Lower scores mean the system treats BTC as more undervalued and tends to hold mo
 1. Open CycleVault. 
 2. Check the current score, status color, recommended allocation, your position, and total TVL.  
 3. Deposit USDC.  
-4. The vault allocates between BTC and USDC according to the live score. 
+4. The vault allocates between cbBTC and USDC according to the live score. 
 5. Withdraw when you want to exit.
 
 Your dashboard shows deposited principal, current value, and unrealized profit or loss in both amount and percentage.
