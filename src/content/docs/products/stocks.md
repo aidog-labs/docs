@@ -8,7 +8,7 @@ draft: false
 ---
 ### What it is
 
-Stocks is AIDOG’s on-chain market for tokenized real-world assets, currently focused on equities. Users swap between supported stock tokens and USDC, BNB, ETH, or $AIDOG.
+Stocks is AIDOG’s on-chain market for tokenized real-world assets, currently focused on equities. Users swap between supported stock tokens and USDC, BNB, or $AIDOG.
 
 Platform-issued tokens end with a. For example, CRCLa is the AIDOG-issued token intended to track CRCL on a 1:1 basis. One CRCLa may be backed by a mix of underlying RWA forms from providers such as Ondo, xStocks, and Binance-mapped assets. Users do not choose that mix. The system routes automatically.
 
